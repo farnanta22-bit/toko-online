@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Pesanan Masuk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Pesanan Masuk</h1>
+    <div>
+        <a href="admin.html">⬅ Kembali ke Admin</a> | 
+        <a href="#" onclick="logoutAdmin()">Logout</a>
+    </div>
+</header>
+
+
+<main>
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Alamat</th>
+                <th>Metode</th>
+                <th>Item</th>
+                <th>Tanggal</th>
+            </tr>
+        </thead>
+        <tbody id="orderList"></tbody>
+    </table>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
